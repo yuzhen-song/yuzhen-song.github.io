@@ -41,6 +41,11 @@ ninja.data = [{
           description: "An independent reproduction of DDAT in MuJoCo, evaluating the necessity of projection operators across four underactuated robotic systems.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/diffusion-trajectories/";
+            },},{id: "projects-quadrupedal-locomotion-with-a-four-fingered-robotic-hand",
+          title: 'Quadrupedal Locomotion with a Four-Fingered Robotic Hand',
+          description: "Turning a 16-DoF robotic hand into a quadruped in MuJoCo through fingertip inverse kinematics, diagonal gait planning, and joint-space PD control.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/hand-locomotion/";
             },},{id: "projects-underactuated-metamorphic-palm-simulation",
           title: 'Underactuated Metamorphic Palm Simulation',
           description: "Modeling a closed-loop, five-link palm for a three-fingered hand in Isaac Sim and Webots, with loop-closure constraints, mesh optimization, and reconfiguration stability analysis.",
@@ -81,7 +86,7 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/cv.pdf?v=d3ce1e9f0b14", "_blank");
+          window.open("/assets/pdf/cv.pdf?v=07b507344ad9", "_blank");
         },
       },{
         id: 'social-email',
