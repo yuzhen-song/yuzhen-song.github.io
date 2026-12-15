@@ -45,5 +45,5 @@ home_sections: true
     at
     <a class="about-link" href="https://www.berkeley.edu/">University of California, Berkeley</a>.
   </p>
-  <p>I am currently applying for PhD programs starting in <strong>Fall 2027</strong>.</p>
+  <p>I am currently applying to graduate programs starting in <strong>Fall 2027</strong>.</p>
 </div>
